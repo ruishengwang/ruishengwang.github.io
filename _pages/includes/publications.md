@@ -170,3 +170,4 @@
 
 - **Peer-reviewed Book Chapter/Entry**
 1. Wang, R. 2016. Ground Based LiDAR. In The International Encyclopedia of Geography, edited by Douglas Richardson. Malden, Oxford: John Wiley and Sons, Ltd.
+2. Qingquan Li, San Jiang, Zhijun Wang, Wenshuai Yu, Ruisheng Wang, 2026. Large-Scale UAV Photogrammetry, Science Press, ISBN 978-7-03-086776-6. 大规模无人机摄影测量 李清泉 姜 三 王智均 于文率 王瑞胜 著北京: 科学出版社, 2026/11 ISBN 978-7-03-086776-6
